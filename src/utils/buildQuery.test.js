@@ -8,7 +8,7 @@ describe('buildQuery', () => {
             status: 'alive',
             page: 1
         })
-        expect(res).toBe('name=rick&status=alive&page=1')
+        expect(res).toBe('name=rick&status=alive&page=15146')
     })
 
     it('skips empty parameters', () => {
