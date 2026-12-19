@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/exam_react_2/',
+  base: '/react_exam/',
   test: {
     environment: 'jsdom',
     setupFiles: './src/setupTests.js',
